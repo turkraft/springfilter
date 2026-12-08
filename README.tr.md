@@ -1181,7 +1181,7 @@ ParseContext ctx = new NormalizingParseContext();
 FilterNode node = parser.parse("userId : 123 and userName ~ 'john%'", ctx);
 ```
 
-`userId`'ı `user`'a ve `userName`'i `user_name`'e otomatik dönüştürür.
+`userId`'yi `user`'a ve `userName`'i `user_name`'e otomatik dönüştürür.
 
 ### Birden Fazla Context'i Birleştirme
 
